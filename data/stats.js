@@ -1,2 +1,2 @@
 /* 由 split_posts.py 自动生成，不要手改（method.html 的數字條用） */
-window.FISH_STATS = {"total":687,"bilibili":687,"github":0,"strong":346,"weak":341,"classic":57,"window_days":30};
+window.FISH_STATS = {"total":671,"bilibili":671,"github":0,"strong":344,"weak":327,"classic":58,"window_days":30};
