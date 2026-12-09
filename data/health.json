@@ -1,10 +1,10 @@
 {
- "last_attempt": "2026-12-09T18:06:23+08:00",
- "last_ok": "2026-12-09T18:06:23+08:00",
+ "last_attempt": "2026-12-09T23:06:32+08:00",
+ "last_ok": "2026-12-09T23:06:32+08:00",
  "consecutive_failures": 0,
  "last_error": null,
- "posts": 746,
- "took_seconds": 381.5,
- "runs": 77,
- "ok_runs": 75
+ "posts": 759,
+ "took_seconds": 390.8,
+ "runs": 78,
+ "ok_runs": 76
 }
