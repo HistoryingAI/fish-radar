@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T13:06:15+08:00",
- "took_seconds": 373.8,
+ "generated_at": "2026-12-31T18:06:15+08:00",
+ "took_seconds": 374.0,
  "window_days": 30,
  "platforms": {
   "bilibili": {
    "ok": true,
-   "count": 330,
+   "count": 338,
    "note": "公開搜索接口，按播放量 + 最新兩種排序採集"
   },
   "github": {
@@ -29,9 +29,9 @@
    "note": "未接入：App 接口需要動態簽名 hkey"
   }
  },
- "total": 926,
+ "total": 935,
  "automation": {
-  "last_ok": "2026-12-31T13:06:15+08:00",
+  "last_ok": "2026-12-31T18:06:15+08:00",
   "consecutive_failures": 0,
   "last_error": null
  }
