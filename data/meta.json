@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T18:06:16+08:00",
- "took_seconds": 374.9,
+ "generated_at": "2027-01-02T23:06:22+08:00",
+ "took_seconds": 380.3,
  "window_days": 30,
  "platforms": {
   "bilibili": {
@@ -10,7 +10,7 @@
   },
   "github": {
    "ok": true,
-   "count": 37,
+   "count": 36,
    "note": "公開 Search API，按最近更新排序"
   },
   "xiaohongshu": {
@@ -29,9 +29,9 @@
    "note": "未接入：App 接口需要動態簽名 hkey"
   }
  },
- "total": 1008,
+ "total": 1064,
  "automation": {
-  "last_ok": "2027-01-02T18:06:16+08:00",
+  "last_ok": "2027-01-02T23:06:22+08:00",
   "consecutive_failures": 0,
   "last_error": null
  }
